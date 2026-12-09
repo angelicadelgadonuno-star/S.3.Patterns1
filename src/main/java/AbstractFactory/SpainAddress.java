@@ -2,9 +2,9 @@ package AbstractFactory;
 
 public class SpainAddress implements Address{
 
-    private String street;
-    private String city;
-    private String postalCode;
+    private final String street;
+    private final String city;
+    private final String postalCode;
 
     public SpainAddress(String street, String city, String postalCode) {
         this.street = street.trim();

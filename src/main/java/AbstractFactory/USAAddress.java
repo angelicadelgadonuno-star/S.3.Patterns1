@@ -1,9 +1,9 @@
 package AbstractFactory;
 
 public class USAAddress implements Address {
-    private String street;
-    private String city;
-    private String stateAndZipCode;
+    private final String street;
+    private final String city;
+    private final String stateAndZipCode;
 
     public USAAddress(String street, String city, String stateAndZipCode) {
         this.street = street.trim();
