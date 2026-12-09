@@ -12,7 +12,7 @@ public class SpainPhone implements Phone {
         if(number.length() != 9){
             throw new IllegalArgumentException("Spanish phone numbers must have 9 digits, got: " + number);
         }
-        return String.format("+ 34 %s %s %s %s",
+        return String.format("+34 %s %s %s %s",
                 number.substring(0,3),
                 number.substring(3,5),
                 number.substring(5,7),
