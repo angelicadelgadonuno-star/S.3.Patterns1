@@ -15,9 +15,4 @@ public class HtmlReportStrategy implements ReportStrategy {
                       </html>
                 """.formatted(data);
     }
-
-    @Override
-    public String getFormatName() {
-        return "HTML";
-    }
 }

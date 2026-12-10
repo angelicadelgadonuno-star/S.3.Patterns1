@@ -12,8 +12,4 @@ public class ExcelReportStrategy implements ReportStrategy {
                 """.formatted(data);
     }
 
-    @Override
-    public String getFormatName() {
-        return "EXCEL";
-    }
 }

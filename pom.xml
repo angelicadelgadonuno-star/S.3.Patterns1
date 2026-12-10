@@ -25,7 +25,6 @@
 
     <build>
         <plugins>
-            <!-- Surefire: para que Maven ejecute tests de JUnit 5 -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>

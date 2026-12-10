@@ -10,8 +10,4 @@ public class WordReportStrategy implements ReportStrategy {
                 """.formatted(data);
     }
 
-    @Override
-    public String getFormatName() {
-        return "WORD";
-    }
 }

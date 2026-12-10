@@ -12,8 +12,4 @@ public class XmlReportStrategy implements ReportStrategy {
                 """.formatted(data);
     }
 
-    @Override
-    public String getFormatName() {
-        return "XML";
-    }
 }

@@ -9,9 +9,4 @@ public class CsvReportStrategy implements ReportStrategy {
         }
         return stringBuilder.toString();
     }
-
-    @Override
-    public String getFormatName() {
-        return "CSV";
-    }
 }

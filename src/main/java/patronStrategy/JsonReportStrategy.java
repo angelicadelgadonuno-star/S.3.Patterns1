@@ -17,8 +17,4 @@ public class JsonReportStrategy implements ReportStrategy {
         return s.replace("\\", "\\\\").replace("\"", "\\\"");
     }
 
-    @Override
-    public String getFormatName() {
-        return "JSON";
-    }
 }

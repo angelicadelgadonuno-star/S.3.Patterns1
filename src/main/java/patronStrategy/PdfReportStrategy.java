@@ -6,8 +6,4 @@ public class PdfReportStrategy implements ReportStrategy {
         return "PDF_STREAM_START\n" + data + "\nPDF_STREAM_END";
     }
 
-    @Override
-    public String getFormatName() {
-        return "PDF";
-    }
 }
