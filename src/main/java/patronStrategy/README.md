@@ -141,32 +141,4 @@ Run the tests with:
 | I — Interface Segregation | Minimal interface: only one method |
 | D — Dependency Inversion | ReportService depends on ReportStrategy, not on implementations |
 
-## Requirements
 
-- Java 17+ (uses text blocks and formatted)
-- Maven with JUnit 5:
-
-    <dependencies>
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter</artifactId>
-            <version>5.10.2</version>
-            <scope>test</scope>
-        </dependency>
-        <dependency>
-            <groupId>org.junit.jupiter</groupId>
-            <artifactId>junit-jupiter-params</artifactId>
-            <version>5.10.2</version>
-            <scope>test</scope>
-        </dependency>
-    </dependencies>
-
-## References
-
-- Design Patterns: Elements of Reusable Object-Oriented Software — Gamma, Helm, Johnson, Vlissides (GoF)
-- Head First Design Patterns — Freeman & Robson
-- JUnit 5 official documentation
-
-## License
-
-Educational project. Free to use and modify.

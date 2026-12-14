@@ -33,7 +33,3 @@ the program shares the same history.
 ## How to run
 
     mvn test
-
-## Author
-
-Angelica Delgado Nuno
